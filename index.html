@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AdvanceNewsBD | For the People, We Are United</title>
+<meta name="description" content="AdvanceNewsBD is an independent digital news publication covering Bangladesh and the world through journalism, investigative reporting, biographies and historical documentation.">
+<meta name="robots" content="index, follow">
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: #fff;
+    color: #111;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+header {
+    border-bottom: 4px solid #111;
+    text-align: center;
+    padding: 22px 12px;
+}
+.logo {
+    font-size: clamp(30px, 7vw, 52px);
+    font-weight: bold;
+    letter-spacing: -2px;
+}
+.tagline {
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+    text-transform: uppercase;
+}
+.date {
+    font: 12px Arial, sans-serif;
+    margin-top: 15px;
+    color: #666;
+}
+nav {
+    display: flex;
+    overflow-x: auto;
+    white-space: nowrap;
+    border-bottom: 1px solid #ccc;
+    padding: 14px 10px;
+    justify-content: flex-start;
+    gap: 25px;
+}
+nav a {
+    text-decoration: none;
+    color: #111;
+    font: bold 12px Arial, sans-serif;
+    text-transform: uppercase;
+}
+nav a:hover {
+    color: #a00000;
+}
+.breaking {
+    background: #111;
+    color: white;
+    padding: 12px;
+    font: bold 12px Arial, sans-serif;
+    letter-spacing: 1px;
+}
+.breaking span {
+    background: #b00000;
+    padding: 6px 10px;
+    margin-right: 10px;
+}
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 20px;
+}
+.section-title {
+    border-bottom: 2px solid #111;
+    padding-bottom: 9px;
+    margin: 25px 0 18px;
+    font-size: 21px;
+}
+.hero {
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 25px;
+}
+.hero-label {
+    font: bold 11px Arial, sans-serif;
+    color: #a00000;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+.hero h1 {
+    font-size: clamp(30px, 6vw, 48px);
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+.hero p {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+.placeholder {
+    background: #eaeaea;
+    height: 210px;
+    margin-top: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #777;
+    font: 13px Arial, sans-serif;
+}
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+.card {
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 18px;
+}
+.card h3 {
+    font-size: 19px;
+    line-height: 1.3;
+    margin: 10px 0;
+}
+.card p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+.category {
+    font: bold 10px Arial, sans-serif;
+    color: #a00000;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.card-image {
+    height: 115px;
+    background: #eee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #777;
+    font: 11px Arial, sans-serif;
+}
+.about {
+    background: #f4f4f4;
+    padding: 25px;
+    margin-top: 35px;
+    line-height: 1.7;
+}
+.about h2 {
+    margin-bottom: 12px;
+}
+footer {
+    background: #111;
+    color: white;
+    padding: 35px 20px;
+    text-align: center;
+    margin-top: 35px;
+    font-family: Arial, sans-serif;
+}
+footer h2 {
+    font-family: Georgia, serif;
+    margin-bottom: 10px;
+}
+footer p {
+    font-size: 12px;
+    color: #ccc;
+    margin-top: 12px;
+}
+footer a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 12px;
+}
+@media(max-width: 450px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+    .container {
+        padding: 15px;
+    }
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="logo">ADVANCENEWSBD</div>
+    <div class="tagline">For the People, We Are United</div>
+    <div class="date" id="date"></div>
+</header>
+<nav>
+    <a href="#">Home</a>
+    <a href="#bangladesh">Bangladesh</a>
+    <a href="#international">World</a>
+    <a href="#politics">Politics</a>
+    <a href="#investigations">Investigations</a>
+    <a href="#economy">Economy</a>
+    <a href="#biographies">Biographies</a>
+    <a href="#history">History</a>
+    <a href="#about">About Us</a>
+</nav>
+<div class="breaking">
+    <span>BREAKING</span>
+    ADVANCENEWSBD — INDEPENDENT JOURNALISM
+</div>
+<main class="container">
+<section class="hero">
+    <div class="hero-label">INDEPENDENT JOURNALISM</div>
+    <h1>Bringing Important Stories to the People.</h1>
+    <p>
+        Independent journalism, investigative reporting,
+        historical documentation and biographies.
+        Covering Bangladesh and the world.
+    </p>
+    <div class="placeholder">
+        FEATURED NEWS PHOTOGRAPH
+    </div>
+</section>
+<section id="bangladesh">
+    <h2 class="section-title">Bangladesh</h2>
+    <div class="grid">
+        <article class="card">
+            <div class="card-image">NEWS IMAGE</div>
+            <div class="category">National News</div>
+            <h3>Bangladesh: Latest National Developments</h3>
+            <p>Important developments and stories from across Bangladesh.</p>
+        </article>
+        <article class="card">
+            <div class="card-image">NEWS IMAGE</div>
+            <div class="category">Politics</div>
+            <h3>Political Affairs and Developments</h3>
+            <p>Reporting on political institutions, policies and public affairs.</p>
+        </article>
+    </div>
+</section>
+<section id="international">
+    <h2 class="section-title">International</h2>
+    <p>Global developments, international affairs and world news.</p>
+</section>
+<section id="investigations">
+    <h2 class="section-title">Investigations & Special Reports</h2>
+    <p>
+        Evidence-based investigations examining matters
+        of public interest, accountability and transparency.
+    </p>
+</section>
+<section id="economy">
+    <h2 class="section-title">Economy & Business</h2>
+    <p>Economic developments, financial affairs and business reporting.</p>
+</section>
+<section id="biographies">
+    <h2 class="section-title">Biographies</h2>
+    <p>
+        Documenting the lives, careers and legacies of
+        influential personalities from Bangladesh and around the world.
+    </p>
+</section>
+<section id="history">
+    <h2 class="section-title">History & Archives</h2>
+    <p>
+        Historical events, important records and documentation
+        preserved for future generations.
+    </p>
+</section>
+<section id="about" class="about">
+    <h2>About AdvanceNewsBD</h2>
+    <p>
+        AdvanceNewsBD is an independent digital media,
+        journalism and research publication headquartered
+        in Bangladesh with an international outlook.
+    </p>
+    <p>
+        Our mission is to inform, educate and empower people
+        through credible journalism, verified information,
+        investigative reporting, biographies and historical
+        documentation.
+    </p>
+    <p>
+        We believe journalism should serve the public interest.
+        Accuracy, transparency, accountability and editorial
+        independence are central to our principles.
+    </p>
+    <br>
+    <strong>For the People, We Are United.</strong>
+</section>
+</main>
+<footer>
+    <h2>ADVANCENEWSBD</h2>
+    <p>For the People, We Are United.</p>
+    <br>
+    <a href="#about">About Us</a>
+    <a href="#history">Archives</a>
+    <a href="#biographies">Biographies</a>
+    <p>© 2026 AdvanceNewsBD. All rights reserved.</p>
+</footer>
+<script>
+document.getElementById("date").textContent =
+new Date().toLocaleDateString("en-GB", {
+    weekday: "long",
+    year: "numeric",
+    month: "long",
+    day: "numeric"
+});
+</script>
+</body>
+</html>
